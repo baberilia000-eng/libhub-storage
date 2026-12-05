@@ -1,1 +1,0 @@
-{"format":"libhub-chapters-v1","chapters":[{"title":"Глава 1","content":"Sdffffcddx"},{"title":"Глава 2","content":"Cccccccc"},{"title":"Глава 3","content":"Ddddfff"},{"title":"Глава 4","content":"Ddddddd"}]}
