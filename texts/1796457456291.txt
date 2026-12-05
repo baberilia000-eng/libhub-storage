@@ -1,0 +1,1 @@
+{"format":"libhub-chapters-v1","chapters":[{"title":"Глава 1","content":"Dhudhdhdhdhhd"},{"title":"Глава 2","content":"Xjididudjxjxjxjxjxjxjxj"},{"title":"Глава 3","content":"Jxjxjxjjxjxjxjxjxjxjxjdjjfdjcjc"},{"title":"Глава 4","content":"Jxjxxjjxjxjxjxjxjxjxjc"},{"title":"Глава 5","content":"Djjxxjjxdjdjdjjxjxjxjdjxjc"},{"title":"Глава 6","content":"Idjxuxjxjxjxjxuxjxj"}]}
